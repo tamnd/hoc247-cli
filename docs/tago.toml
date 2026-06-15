@@ -1,0 +1,10 @@
+title       = "hoc247"
+baseURL     = "https://hoc247-cli.tamnd.com/"
+description = "A command line for hoc247."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/hoc247-cli"
